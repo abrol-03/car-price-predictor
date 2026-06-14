@@ -1,20 +1,44 @@
-# AI Car Price Predictor
+# 🚗 AI Car Price Predictor
 
-Machine Learning project that predicts used car prices using Random Forest Regression.
+A Machine Learning web application that predicts used car prices using Random Forest Regression.
 
 ## Features
 
-- Data Cleaning
-- Outlier Removal
-- Feature Engineering
-- Random Forest Regression
-- Interactive Streamlit Dashboard
-- Deployment Ready
+* Data Cleaning
+* Missing Value Handling
+* Outlier Removal
+* Feature Engineering
+* Random Forest Regression
+* Interactive Streamlit Dashboard
+* Downloadable Prediction Reports
 
 ## Tech Stack
 
-Python
-Scikit Learn
-Pandas
-NumPy
-Streamlit
+* Python
+* Pandas
+* NumPy
+* Scikit-Learn
+* Streamlit
+* Joblib
+
+## ML Workflow
+
+1. Data Collection
+2. Data Cleaning
+3. Outlier Removal
+4. Feature Engineering
+5. Model Training
+6. Model Evaluation
+7. Deployment
+
+## Features Used
+
+* Company
+* Fuel Type
+* Kilometers Driven
+* Car Age
+
+## Author
+
+Arjun Abrol
+B.Tech CSE
